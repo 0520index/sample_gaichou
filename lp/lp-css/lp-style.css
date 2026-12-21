@@ -1802,14 +1802,25 @@ body.menu-open .floating-cta {
     text-align: left;
     color: #072255;
     /* 縁取りで文字を一段太く（塗りの外側にだけ線を足す） */
-    -webkit-text-stroke: 0.65cqw currentColor;
+    -webkit-text-stroke: 0.4cqw currentColor;
     paint-order: stroke fill;
-    letter-spacing: 0.01em;
+    letter-spacing: 0.02em;
     /* 白フチ＋影で背景から浮かせる */
     text-shadow:
-        0.6cqw 0 #fff, -0.6cqw 0 #fff, 0 0.6cqw #fff, 0 -0.6cqw #fff,
-        0.45cqw 0.45cqw #fff, -0.45cqw 0.45cqw #fff, 0.45cqw -0.45cqw #fff, -0.45cqw -0.45cqw #fff,
-        0 0.8cqw 1.2cqw rgba(0, 30, 90, 0.35);
+        0.45cqw 0 #fff, -0.45cqw 0 #fff, 0 0.45cqw #fff, 0 -0.45cqw #fff,
+        0.32cqw 0.32cqw #fff, -0.32cqw 0.32cqw #fff, 0.32cqw -0.32cqw #fff, -0.32cqw -0.32cqw #fff,
+        0 0.7cqw 1.1cqw rgba(0, 30, 90, 0.3);
+}
+
+/* スマホ（画像の表示幅が狭いとき）は縁取りを細くして、文字のつぶれを防ぐ */
+@container (max-width: 520px) {
+    .lp-hero-h1 {
+        -webkit-text-stroke: 0.2cqw currentColor;
+        letter-spacing: 0.035em;
+        text-shadow:
+            0.3cqw 0 #fff, -0.3cqw 0 #fff, 0 0.3cqw #fff, 0 -0.3cqw #fff,
+            0 0.6cqw 0.9cqw rgba(0, 30, 90, 0.3);
+    }
 }
 
 .lp-hero-h1 span {

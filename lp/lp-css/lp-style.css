@@ -1782,6 +1782,35 @@ body.menu-open .floating-cta {
     white-space: nowrap;
 }
 
+/* 上部バナー（対応エリア・スピード・価格） */
+
+/* 左上のヘッダー直下にくっつけるバナー（左が濃く、右へ向かって透明になる） */
+.lp-hero-badges {
+    left: 0;
+    top: 0;
+    width: 74%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: linear-gradient(90deg, #ffd800 0%, rgba(255, 216, 0, 0.96) 55%, rgba(255, 216, 0, 0) 100%);
+    color: #072255;
+    font-size: 5.2cqw;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.lp-hero-badges li {
+    display: flex;
+    align-items: center;
+    padding: 1.8cqw 3.5cqw 2cqw;
+}
+
+.lp-hero-badges em {
+    font-style: normal;
+    font-size: 1.3em;
+    color: #d80f1c;
+}
+
 /* 見出し（背景の空・雲の上に載せるため白フチ） */
 
 .lp-hero-h1,

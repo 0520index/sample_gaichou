@@ -1845,16 +1845,25 @@ body.menu-open .floating-cta {
 
 .lp-hero-lead {
     left: 5%;
-    top: 38.5%;
+    top: 38.4%;
+    padding: 0.8cqw 3cqw;
     font-size: 4.3cqw;
-    line-height: 1.5;
+    line-height: 1.35;
+    /* 背景に溶け込まないよう、うっすら白地＋細い枠で囲む */
+    background: rgba(255, 255, 255, 0.82);
+    border: 0.3cqw solid rgba(15, 91, 216, 0.35);
+    border-radius: 999px;
+    box-shadow: 0 0.5cqw 1.2cqw rgba(8, 50, 140, 0.18);
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
+    text-shadow: none;
 }
 
 /* 価格訴求パネル */
 
 .lp-hero-price {
     left: 5%;
-    top: 43%;
+    top: 44.6%;
     width: 56%;
     height: 15%;
     display: flex;

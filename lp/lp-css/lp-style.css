@@ -1782,73 +1782,72 @@ body.menu-open .floating-cta {
     white-space: nowrap;
 }
 
-/* 上部バナー（対応エリア・スピード・価格） */
+/* 悩みチップ（ネイビーの斜めパネル＋黄色チェック。横に3つ並べる） */
 
-/* 左上のヘッダー直下にくっつけるバナー（左が濃く、右へ向かって透明になる） */
-.lp-hero-badges {
-    left: 0;
-    top: 0;
-    width: 74%;
-    margin: 0;
+.lp-hero-chips {
+    left: 3%;
+    top: 55.5%;
+    width: 94%;
+    display: flex;
+    gap: 1.6cqw;
     padding: 0;
     list-style: none;
-    background: linear-gradient(90deg, #ffd800 0%, rgba(255, 216, 0, 0.96) 55%, rgba(255, 216, 0, 0) 100%);
-    color: #072255;
-    font-size: 5.2cqw;
-    font-weight: 900;
-    line-height: 1;
 }
 
-.lp-hero-badges li {
+.lp-hero-chips li {
     display: flex;
     align-items: center;
-    padding: 1.8cqw 3.5cqw 2cqw;
+    gap: 1cqw;
+    padding: 1.3cqw 2.4cqw 1.3cqw 1.6cqw;
+    font-size: 3.2cqw;
+    line-height: 1;
+    letter-spacing: 0.01em;
+    color: #fff;
+    background: linear-gradient(180deg, #17407f, #0a2150);
+    border: 0.25cqw solid rgba(255, 255, 255, 0.55);
+    border-radius: 1.2cqw;
+    box-shadow: 0 0.6cqw 1.2cqw rgba(0, 0, 0, 0.45);
+    transform: skewX(-8deg);
 }
 
-.lp-hero-badges em {
-    font-style: normal;
-    font-size: 1.3em;
-    color: #d80f1c;
+.lp-hero-chips li::before {
+    content: "✓";
+    flex: none;
+    width: 4cqw;
+    height: 4cqw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.8cqw;
+    font-weight: 900;
+    color: #0a2150;
+    background: #ffd800;
+    border-radius: 50%;
 }
 
-/* 見出し（背景の空・雲の上に載せるため白フチ） */
-
-.lp-hero-h1,
-.lp-hero-lead {
-    text-shadow:
-        0.25cqw 0 #fff, -0.25cqw 0 #fff, 0 0.25cqw #fff, 0 -0.25cqw #fff,
-        0.18cqw 0.18cqw #fff, -0.18cqw 0.18cqw #fff, 0.18cqw -0.18cqw #fff, -0.18cqw -0.18cqw #fff,
-        0 0.4cqw 1cqw rgba(255, 255, 255, 0.85);
-}
+/* 見出し（暗くした背景に白抜き＋赤の強調） */
 
 .lp-hero-h1 {
     left: 4.5%;
-    top: 10.2%;
+    top: 8.4%;
     width: 78%;
-    font-size: 10.2cqw;
+    font-size: 11cqw;
     font-weight: 1000;
-    line-height: 1.25;
+    line-height: 1.22;
     text-align: left;
-    color: #072255;
+    color: #fff;
     /* 縁取りで文字を一段太く（塗りの外側にだけ線を足す） */
-    -webkit-text-stroke: 0.4cqw currentColor;
+    -webkit-text-stroke: 0.8cqw #031230;
     paint-order: stroke fill;
     letter-spacing: 0.02em;
-    /* 白フチ＋影で背景から浮かせる */
-    text-shadow:
-        0.45cqw 0 #fff, -0.45cqw 0 #fff, 0 0.45cqw #fff, 0 -0.45cqw #fff,
-        0.32cqw 0.32cqw #fff, -0.32cqw 0.32cqw #fff, 0.32cqw -0.32cqw #fff, -0.32cqw -0.32cqw #fff,
-        0 0.7cqw 1.1cqw rgba(0, 30, 90, 0.3);
+    text-shadow: 0 0.9cqw 0 #031230, 0 1.4cqw 2.4cqw rgba(0, 0, 0, 0.75);
 }
 
 /* スマホ（画像の表示幅が狭いとき）は縁取りを細くして、文字のつぶれを防ぐ */
 @container (max-width: 520px) {
     .lp-hero-h1 {
-        -webkit-text-stroke: 0.2cqw currentColor;
+        -webkit-text-stroke: 0.55cqw #031230;
         letter-spacing: 0.035em;
-        text-shadow:
-            0.3cqw 0 #fff, -0.3cqw 0 #fff, 0 0.3cqw #fff, 0 -0.3cqw #fff,
-            0 0.6cqw 0.9cqw rgba(0, 30, 90, 0.3);
     }
 }
 
@@ -1858,100 +1857,44 @@ body.menu-open .floating-cta {
 
 .lp-hero-h1 em {
     font-style: normal;
-    font-size: 1.23em;
-    color: #0f5bd8;
+    font-size: 1.28em;
+    color: #ff2b2b;
+    -webkit-text-stroke: 1.1cqw #fff;
+    text-shadow: 0 0.9cqw 0 #7a0a0a, 0 1.6cqw 2.4cqw rgba(0, 0, 0, 0.7);
+}
+
+@container (max-width: 520px) {
+    .lp-hero-h1 em {
+        -webkit-text-stroke: 0.8cqw #fff;
+    }
 }
 
 .lp-hero-underline {
     left: 3%;
-    top: 36.2%;
-    width: 70%;
-    height: 1.1%;
-    background: linear-gradient(90deg, rgba(255, 216, 0, 0), #ffd800 14%, #ffd800 86%, rgba(255, 216, 0, 0));
-    transform: rotate(-1deg);
+    top: 36.8%;
+    width: 72%;
+    height: 1.2%;
+    background: linear-gradient(90deg, rgba(255, 216, 0, 0), #ffd800 12%, #ffd800 88%, rgba(255, 216, 0, 0));
+    transform: rotate(-1.5deg);
     border-radius: 999px;
+    box-shadow: 0 0.4cqw 1cqw rgba(0, 0, 0, 0.5);
 }
 
 .lp-hero-lead {
     left: 5%;
-    top: 38.4%;
-    padding: 0.8cqw 3cqw;
-    font-size: 4.3cqw;
-    line-height: 1.35;
-    /* 背景に溶け込まないよう、うっすら白地＋細い枠で囲む */
-    background: rgba(255, 255, 255, 0.82);
-    border: 0.3cqw solid rgba(15, 91, 216, 0.35);
-    border-radius: 999px;
-    box-shadow: 0 0.5cqw 1.2cqw rgba(8, 50, 140, 0.18);
-    -webkit-backdrop-filter: blur(3px);
-    backdrop-filter: blur(3px);
-    text-shadow: none;
-}
-
-/* 価格訴求パネル */
-
-.lp-hero-price {
-    left: 5%;
-    top: 44.6%;
-    width: 56%;
-    height: 15%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.8cqw;
-    padding: 0 1.5cqw;
+    top: 38.6%;
+    font-size: 3.8cqw;
+    line-height: 1.45;
     color: #fff;
-    background: linear-gradient(180deg, rgba(20, 78, 170, 0.95), rgba(8, 44, 112, 0.96));
-    border: 0.5cqw solid #fff;
-    border-radius: 3cqw;
-    box-shadow: 0 0.8cqw 1.8cqw rgba(8, 50, 140, 0.4);
+    -webkit-text-stroke: 0.9cqw #031230;
+    paint-order: stroke fill;
+    text-shadow: 0 0.4cqw 0.8cqw rgba(0, 0, 0, 0.5);
 }
 
-.lp-hero-price-tag {
-    padding: 0.7cqw 3cqw;
-    font-size: 3.1cqw;
-    line-height: 1.2;
-    color: #fff;
-    background: linear-gradient(180deg, #ff4b3a, #d80f1c);
-    border-radius: 999px;
-}
-
-.lp-hero-price-main {
-    display: flex;
-    align-items: baseline;
-    justify-content: center;
-    gap: 0.8cqw;
-    line-height: 1;
-}
-
-.lp-hero-price-main small {
-    font-size: 3.4cqw;
-}
-
-.lp-hero-price-main b {
-    font-size: 10cqw;
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    color: #ffe100;
-    text-shadow: 0 0.5cqw 0 #b8860b, 0 0.9cqw 1.2cqw rgba(0, 20, 70, 0.5);
-}
-
-.lp-hero-price-main i {
-    font-style: normal;
-    font-size: 4.6cqw;
-    color: #ffe100;
-}
-
-.lp-hero-price-sub {
-    font-size: 3.1cqw;
-    line-height: 1.2;
-}
-
-.lp-hero-price-sub em {
+.lp-hero-lead em {
     font-style: normal;
     font-size: 1.25em;
-    color: #ffe100;
+    color: #ffd800;
 }
 
 /* 「こんなお悩みありませんか？」（青い線の間） */
@@ -1968,9 +1911,9 @@ body.menu-open .floating-cta {
     text-align: center;
 }
 
-/* アイコン下のラベル（画像内のピルの上に重ねる） */
+/* 月桂樹バッジ内の実績テキスト（画像内の月桂樹の中に重ねる） */
 
-.lp-hero-labels {
+.lp-hero-awards {
     left: 0;
     top: 0;
     width: 100%;
@@ -1980,39 +1923,50 @@ body.menu-open .floating-cta {
     pointer-events: none;
 }
 
-.lp-hero-labels li {
+.lp-hero-awards li {
     position: absolute;
-    top: 81.8%;
-    height: 5.1%;
+    top: 69.6%;
+    width: 22%;
+    height: 14.4%;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    font-size: 5.4cqw;
-    letter-spacing: 0.04em;
+    gap: 0.5cqw;
+    text-align: center;
     line-height: 1;
-    color: #fff;
-    background: linear-gradient(180deg, #2a68b8, #12428c);
-    border: 0.35cqw solid #fff;
-    border-radius: 999px;
-    box-shadow: 0 0 0 0.45cqw #12407f;
-    text-shadow: 0 0.3cqw 0.5cqw rgba(0, 25, 80, 0.6);
+    color: #0b2d6b;
 }
 
-.lp-hero-labels li:nth-child(1) {
-    left: 4.9%;
-    width: 27.1%;
+.lp-hero-awards li:nth-child(1) {
+    left: 5.1%;
 }
 
-.lp-hero-labels li:nth-child(2) {
-    left: 37.8%;
-    width: 23.8%;
-    letter-spacing: 0.2em;
-    text-indent: 0.2em;
+.lp-hero-awards li:nth-child(2) {
+    left: 38.5%;
+    /* 真ん中の月桂樹は左右より少し上にあるので合わせる */
+    top: 67%;
 }
 
-.lp-hero-labels li:nth-child(3) {
-    left: 68.1%;
-    width: 25.9%;
+.lp-hero-awards li:nth-child(3) {
+    left: 71.6%;
+}
+
+.lp-hero-awards .aw-sm {
+    font-size: 2.8cqw;
+    letter-spacing: 0;
+}
+
+.lp-hero-awards .aw-num {
+    font-size: 5.8cqw;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    color: #0f5bd8;
+}
+
+.lp-hero-awards .aw-num small {
+    font-size: 3cqw;
+    letter-spacing: 0;
 }
 
 /* 下部バナー */
@@ -2034,4 +1988,41 @@ body.menu-open .floating-cta {
     font-style: normal;
     font-size: 1.235em;
     color: #ffe100;
+}
+
+/* 画像の下に続く4つの対応力バー（ネイビー背景・アイコン付き） */
+
+.lp-hero-features {
+    container-type: inline-size;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: #fff;
+    background: linear-gradient(180deg, #0f3a78, #06183d);
+    border-top: 3px solid #ffd800;
+}
+
+.lp-hero-features li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6cqw;
+    padding: 3.6cqw 1cqw 3.8cqw;
+    text-align: center;
+    font-size: 2.8cqw;
+    font-weight: 900;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.lp-hero-features li+li {
+    border-left: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.lp-hero-features svg {
+    width: 8.4cqw;
+    height: 8.4cqw;
+    color: #ffd800;
 }

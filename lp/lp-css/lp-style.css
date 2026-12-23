@@ -1945,7 +1945,11 @@ body.menu-open .floating-cta {
 .lp-hero-awards li:nth-child(2) {
     left: 38.5%;
     /* 真ん中の月桂樹は左右より少し上にあるので合わせる */
-    top: 67%;
+    top: 67.6%;
+}
+
+.lp-hero-awards li:nth-child(2) .aw-sm:last-child {
+    font-size: 2.15cqw;
 }
 
 .lp-hero-awards li:nth-child(3) {
@@ -2080,9 +2084,9 @@ body.menu-open .floating-cta {
 }
 
 .lp-s01-note {
-    right: 0.8%;
-    top: 12.2%;
-    font-size: 2.6cqw;
+    right: 0.4%;
+    top: 13.6%;
+    font-size: 2.45cqw;
     line-height: 1.4;
     font-weight: 700;
     transform: rotate(-6deg);
@@ -2167,10 +2171,10 @@ body.menu-open .floating-cta {
 }
 
 .lp-s01-bubble {
-    left: 12.6%;
-    top: 87.6%;
+    left: 13%;
+    top: 87%;
     width: 31%;
-    font-size: 2.55cqw;
+    font-size: 2.45cqw;
     line-height: 1.5;
     font-weight: 700;
     white-space: nowrap;
@@ -2178,8 +2182,8 @@ body.menu-open .floating-cta {
 }
 
 .lp-s01-cta {
-    left: 50%;
-    top: 87.8%;
+    left: 51.2%;
+    top: 87.6%;
     width: 44%;
     line-height: 1.3;
     transform: rotate(-3deg);
@@ -2224,4 +2228,248 @@ body.menu-open .floating-cta {
     font-weight: 700;
     line-height: 1.7;
     color: #24344d;
+}
+
+/* ===== section02 安くできる理由（2枚の背景画像＋HTMLテキスト） ===== */
+
+.lp-s02-stage {
+    position: relative;
+    container-type: inline-size;
+    overflow: hidden;
+}
+
+.lp-s02-layer {
+    position: absolute;
+    inset: 0;
+    color: #0b2a5c;
+    font-weight: 900;
+}
+
+.lp-s02-layer>* {
+    position: absolute;
+    margin: 0;
+}
+
+.lp-s02-title {
+    left: 3%;
+    top: 6.2%;
+    width: 58%;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+}
+
+.lp-s02-kicker {
+    display: inline-block;
+    margin-bottom: 1.2cqw;
+    font-size: 6.4cqw;
+    background: linear-gradient(transparent 72%, #ffe14a 72% 90%, transparent 90%);
+    transform: rotate(-4deg);
+    transform-origin: left center;
+}
+
+.lp-s02-main {
+    display: block;
+    font-size: 8.6cqw;
+    white-space: nowrap;
+    text-shadow: 0.25cqw 0.25cqw 0 #fff, 0 0 1.2cqw rgba(255, 255, 255, 0.8);
+}
+
+.lp-s02-accent {
+    margin-top: 1.4cqw;
+    font-size: 9.2cqw;
+    color: #0c8f86;
+    background: linear-gradient(transparent 70%, #ffe14a 70% 90%, transparent 90%);
+}
+
+.lp-s02-note {
+    right: 2.2%;
+    top: 4.6%;
+    font-size: 3.4cqw;
+    line-height: 1.35;
+    transform: rotate(-6deg);
+    text-shadow: 0 0 0.8cqw #fff, 0 0 1.4cqw rgba(255, 255, 255, 0.85);
+}
+
+.lp-s02-head {
+    top: 45.6%;
+    height: 7.2%;
+    width: 43%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.5cqw;
+    line-height: 1;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.lp-s02-head--l {
+    left: 4.4%;
+}
+
+.lp-s02-head--r {
+    left: 52.3%;
+}
+
+.lp-s02-head em {
+    font-style: normal;
+    color: #ffe14a;
+}
+
+.lp-s02-flow {
+    top: 67.2%;
+    width: 43%;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr;
+    text-align: center;
+    font-size: 3cqw;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+.lp-s02-flow--l {
+    left: 4.4%;
+}
+
+.lp-s02-flow--r {
+    left: 51.6%;
+    width: 44%;
+    grid-template-columns: 1fr 1.5fr;
+    column-gap: 10cqw;
+}
+
+.lp-s02-cost {
+    left: 21.5%;
+    top: 75.6%;
+    font-size: 3.1cqw;
+    line-height: 1.35;
+    color: #3a3f48;
+}
+
+.lp-s02-zero {
+    left: 55.6%;
+    top: 74.1%;
+    width: 36%;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 1.2cqw;
+    padding: 0.8cqw 0;
+    border: 0.35cqw solid #0c8f86;
+    border-radius: 999px;
+    background: #fff;
+    color: #0b2a5c;
+    font-size: 3.1cqw;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.lp-s02-zero em {
+    font-style: normal;
+    font-size: 5.2cqw;
+    color: #0c8f86;
+    line-height: 1;
+}
+
+.lp-s02-zero em small {
+    font-size: 3.1cqw;
+}
+
+.lp-s02-brush {
+    width: 38%;
+    text-align: center;
+    line-height: 1.3;
+    transform: rotate(-4deg);
+}
+
+.lp-s02-brush--l {
+    left: 7.4%;
+    top: 84.5%;
+    font-size: 3.15cqw;
+    color: #fff;
+    text-shadow: 0 0.3cqw 0.6cqw rgba(90, 0, 0, 0.45);
+}
+
+.lp-s02-brush--l em {
+    font-style: normal;
+    font-size: 1.25em;
+    color: #ffe14a;
+}
+
+.lp-s02-brush--r {
+    left: 53.6%;
+    top: 82%;
+    width: 40%;
+    font-size: 3.05cqw;
+    white-space: nowrap;
+    color: #0b2a5c;
+}
+
+.lp-s02-brush--r em {
+    font-style: normal;
+    font-size: 1.2em;
+    color: #0c8f86;
+}
+
+.lp-s02b-title {
+    left: 12%;
+    top: 5.8%;
+    width: 76%;
+    text-align: center;
+    font-size: 5cqw;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-shadow: 0 0 1cqw #fff;
+}
+
+.lp-s02b-cards {
+    left: 4%;
+    top: 28.2%;
+    width: 92%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.2%;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+.lp-s02b-cards li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.4cqw;
+}
+
+.lp-s02b-cards strong {
+    font-size: 5.2cqw;
+    line-height: 1;
+    color: #0c7f8a;
+    white-space: nowrap;
+}
+
+.lp-s02b-cards span {
+    font-size: 2.9cqw;
+    line-height: 1.4;
+    white-space: nowrap;
+    color: #0b2a5c;
+}
+
+.lp-s02b-close {
+    left: 16%;
+    top: 70.2%;
+    width: 70%;
+    text-align: center;
+    font-size: 4.1cqw;
+    line-height: 1.45;
+    transform: rotate(-3deg);
+}
+
+.lp-s02b-close em {
+    font-style: normal;
+    font-size: 1.35em;
+}
+
+.lp-s02b-close strong {
+    font-size: 1.3em;
 }
